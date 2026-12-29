@@ -1,0 +1,1012 @@
+{
+  "configuration": {
+    "first_seed": 17200,
+    "seeds": 12,
+    "sizes": [
+      [
+        10,
+        3
+      ],
+      [
+        24,
+        5
+      ],
+      [
+        48,
+        8
+      ]
+    ],
+    "scenarios": [
+      "loose_dense",
+      "tight_dense",
+      "tight_sparse",
+      "capacity_deficit"
+    ],
+    "mip_time_limit_seconds": 5.0,
+    "mip_relative_gap_target": 0.0
+  },
+  "environment": {
+    "python": "3.12.16",
+    "scipy": "1.17.0",
+    "numpy": "2.3.5",
+    "system": "Linux",
+    "machine": "x86_64"
+  },
+  "distinct_instances": 144,
+  "method_evaluations": 576,
+  "independent_reference_checks": 48,
+  "arithmetic_infeasibility_certificates": 36,
+  "summary": [
+    {
+      "scenario": "capacity_deficit",
+      "tasks": 10,
+      "resources": 3,
+      "method": "cheapest",
+      "instances": 12,
+      "statuses": {
+        "DEAD_END": 12
+      },
+      "valid_incumbents": 0,
+      "paired_with_optimum": 0,
+      "matches_optimum": 0,
+      "mean_relative_gap_when_paired": null,
+      "worst_relative_gap_when_paired": null,
+      "lp_paired": 0,
+      "mean_lp_integrality_gap": null,
+      "worst_lp_integrality_gap": null,
+      "median_seconds": 3.3219499528058805e-05,
+      "p95_seconds": 9.067399878404103e-05
+    },
+    {
+      "scenario": "capacity_deficit",
+      "tasks": 10,
+      "resources": 3,
+      "method": "scarcity_regret",
+      "instances": 12,
+      "statuses": {
+        "DEAD_END": 12
+      },
+      "valid_incumbents": 0,
+      "paired_with_optimum": 0,
+      "matches_optimum": 0,
+      "mean_relative_gap_when_paired": null,
+      "worst_relative_gap_when_paired": null,
+      "lp_paired": 0,
+      "mean_lp_integrality_gap": null,
+      "worst_lp_integrality_gap": null,
+      "median_seconds": 3.64540010195924e-05,
+      "p95_seconds": 0.00019262500063632615
+    },
+    {
+      "scenario": "capacity_deficit",
+      "tasks": 10,
+      "resources": 3,
+      "method": "highs_milp",
+      "instances": 12,
+      "statuses": {
+        "INFEASIBLE": 12
+      },
+      "valid_incumbents": 0,
+      "paired_with_optimum": 0,
+      "matches_optimum": 0,
+      "mean_relative_gap_when_paired": null,
+      "worst_relative_gap_when_paired": null,
+      "lp_paired": 0,
+      "mean_lp_integrality_gap": null,
+      "worst_lp_integrality_gap": null,
+      "median_seconds": 0.001481320001403219,
+      "p95_seconds": 0.0023856570005591493
+    },
+    {
+      "scenario": "capacity_deficit",
+      "tasks": 10,
+      "resources": 3,
+      "method": "highs_lp",
+      "instances": 12,
+      "statuses": {
+        "INFEASIBLE": 12
+      },
+      "valid_incumbents": 0,
+      "paired_with_optimum": 0,
+      "matches_optimum": 0,
+      "mean_relative_gap_when_paired": null,
+      "worst_relative_gap_when_paired": null,
+      "lp_paired": 0,
+      "mean_lp_integrality_gap": null,
+      "worst_lp_integrality_gap": null,
+      "median_seconds": 0.001341122500889469,
+      "p95_seconds": 0.002537722000852227
+    },
+    {
+      "scenario": "capacity_deficit",
+      "tasks": 24,
+      "resources": 5,
+      "method": "cheapest",
+      "instances": 12,
+      "statuses": {
+        "DEAD_END": 12
+      },
+      "valid_incumbents": 0,
+      "paired_with_optimum": 0,
+      "matches_optimum": 0,
+      "mean_relative_gap_when_paired": null,
+      "worst_relative_gap_when_paired": null,
+      "lp_paired": 0,
+      "mean_lp_integrality_gap": null,
+      "worst_lp_integrality_gap": null,
+      "median_seconds": 8.582699956605211e-05,
+      "p95_seconds": 0.00037919100213912316
+    },
+    {
+      "scenario": "capacity_deficit",
+      "tasks": 24,
+      "resources": 5,
+      "method": "scarcity_regret",
+      "instances": 12,
+      "statuses": {
+        "DEAD_END": 12
+      },
+      "valid_incumbents": 0,
+      "paired_with_optimum": 0,
+      "matches_optimum": 0,
+      "mean_relative_gap_when_paired": null,
+      "worst_relative_gap_when_paired": null,
+      "lp_paired": 0,
+      "mean_lp_integrality_gap": null,
+      "worst_lp_integrality_gap": null,
+      "median_seconds": 7.307800115086138e-05,
+      "p95_seconds": 0.0005194680015847553
+    },
+    {
+      "scenario": "capacity_deficit",
+      "tasks": 24,
+      "resources": 5,
+      "method": "highs_milp",
+      "instances": 12,
+      "statuses": {
+        "INFEASIBLE": 12
+      },
+      "valid_incumbents": 0,
+      "paired_with_optimum": 0,
+      "matches_optimum": 0,
+      "mean_relative_gap_when_paired": null,
+      "worst_relative_gap_when_paired": null,
+      "lp_paired": 0,
+      "mean_lp_integrality_gap": null,
+      "worst_lp_integrality_gap": null,
+      "median_seconds": 0.0015889140013314318,
+      "p95_seconds": 0.004523086001427146
+    },
+    {
+      "scenario": "capacity_deficit",
+      "tasks": 24,
+      "resources": 5,
+      "method": "highs_lp",
+      "instances": 12,
+      "statuses": {
+        "INFEASIBLE": 12
+      },
+      "valid_incumbents": 0,
+      "paired_with_optimum": 0,
+      "matches_optimum": 0,
+      "mean_relative_gap_when_paired": null,
+      "worst_relative_gap_when_paired": null,
+      "lp_paired": 0,
+      "mean_lp_integrality_gap": null,
+      "worst_lp_integrality_gap": null,
+      "median_seconds": 0.0016796185009297915,
+      "p95_seconds": 0.0030229090007196646
+    },
+    {
+      "scenario": "capacity_deficit",
+      "tasks": 48,
+      "resources": 8,
+      "method": "cheapest",
+      "instances": 12,
+      "statuses": {
+        "DEAD_END": 12
+      },
+      "valid_incumbents": 0,
+      "paired_with_optimum": 0,
+      "matches_optimum": 0,
+      "mean_relative_gap_when_paired": null,
+      "worst_relative_gap_when_paired": null,
+      "lp_paired": 0,
+      "mean_lp_integrality_gap": null,
+      "worst_lp_integrality_gap": null,
+      "median_seconds": 0.000157362499521696,
+      "p95_seconds": 0.00020459200095501728
+    },
+    {
+      "scenario": "capacity_deficit",
+      "tasks": 48,
+      "resources": 8,
+      "method": "scarcity_regret",
+      "instances": 12,
+      "statuses": {
+        "DEAD_END": 12
+      },
+      "valid_incumbents": 0,
+      "paired_with_optimum": 0,
+      "matches_optimum": 0,
+      "mean_relative_gap_when_paired": null,
+      "worst_relative_gap_when_paired": null,
+      "lp_paired": 0,
+      "mean_lp_integrality_gap": null,
+      "worst_lp_integrality_gap": null,
+      "median_seconds": 0.00013916599891672377,
+      "p95_seconds": 0.0002352880001126323
+    },
+    {
+      "scenario": "capacity_deficit",
+      "tasks": 48,
+      "resources": 8,
+      "method": "highs_milp",
+      "instances": 12,
+      "statuses": {
+        "INFEASIBLE": 12
+      },
+      "valid_incumbents": 0,
+      "paired_with_optimum": 0,
+      "matches_optimum": 0,
+      "mean_relative_gap_when_paired": null,
+      "worst_relative_gap_when_paired": null,
+      "lp_paired": 0,
+      "mean_lp_integrality_gap": null,
+      "worst_lp_integrality_gap": null,
+      "median_seconds": 0.002169357001548633,
+      "p95_seconds": 0.011449044999608304
+    },
+    {
+      "scenario": "capacity_deficit",
+      "tasks": 48,
+      "resources": 8,
+      "method": "highs_lp",
+      "instances": 12,
+      "statuses": {
+        "INFEASIBLE": 12
+      },
+      "valid_incumbents": 0,
+      "paired_with_optimum": 0,
+      "matches_optimum": 0,
+      "mean_relative_gap_when_paired": null,
+      "worst_relative_gap_when_paired": null,
+      "lp_paired": 0,
+      "mean_lp_integrality_gap": null,
+      "worst_lp_integrality_gap": null,
+      "median_seconds": 0.001898251000966411,
+      "p95_seconds": 0.0053180610011622775
+    },
+    {
+      "scenario": "loose_dense",
+      "tasks": 10,
+      "resources": 3,
+      "method": "cheapest",
+      "instances": 12,
+      "statuses": {
+        "FEASIBLE": 12
+      },
+      "valid_incumbents": 12,
+      "paired_with_optimum": 12,
+      "matches_optimum": 7,
+      "mean_relative_gap_when_paired": 0.07155408471823979,
+      "worst_relative_gap_when_paired": 0.2995169082125604,
+      "lp_paired": 0,
+      "mean_lp_integrality_gap": null,
+      "worst_lp_integrality_gap": null,
+      "median_seconds": 0.0001542330010124715,
+      "p95_seconds": 0.00026954900022246875
+    },
+    {
+      "scenario": "loose_dense",
+      "tasks": 10,
+      "resources": 3,
+      "method": "scarcity_regret",
+      "instances": 12,
+      "statuses": {
+        "FEASIBLE": 12
+      },
+      "valid_incumbents": 12,
+      "paired_with_optimum": 12,
+      "matches_optimum": 12,
+      "mean_relative_gap_when_paired": 0.0,
+      "worst_relative_gap_when_paired": 0.0,
+      "lp_paired": 0,
+      "mean_lp_integrality_gap": null,
+      "worst_lp_integrality_gap": null,
+      "median_seconds": 0.0001350645015918417,
+      "p95_seconds": 0.00021233300140011124
+    },
+    {
+      "scenario": "loose_dense",
+      "tasks": 10,
+      "resources": 3,
+      "method": "highs_milp",
+      "instances": 12,
+      "statuses": {
+        "OPTIMAL": 12
+      },
+      "valid_incumbents": 12,
+      "paired_with_optimum": 12,
+      "matches_optimum": 12,
+      "mean_relative_gap_when_paired": 0.0,
+      "worst_relative_gap_when_paired": 0.0,
+      "lp_paired": 0,
+      "mean_lp_integrality_gap": null,
+      "worst_lp_integrality_gap": null,
+      "median_seconds": 0.0053921105009067105,
+      "p95_seconds": 0.5196744029999536
+    },
+    {
+      "scenario": "loose_dense",
+      "tasks": 10,
+      "resources": 3,
+      "method": "highs_lp",
+      "instances": 12,
+      "statuses": {
+        "LOWER_BOUND": 12
+      },
+      "valid_incumbents": 0,
+      "paired_with_optimum": 0,
+      "matches_optimum": 0,
+      "mean_relative_gap_when_paired": null,
+      "worst_relative_gap_when_paired": null,
+      "lp_paired": 12,
+      "mean_lp_integrality_gap": 0.01233455957761366,
+      "worst_lp_integrality_gap": 0.053618421052631614,
+      "median_seconds": 0.0017318499976681778,
+      "p95_seconds": 0.013955200000054901
+    },
+    {
+      "scenario": "loose_dense",
+      "tasks": 24,
+      "resources": 5,
+      "method": "cheapest",
+      "instances": 12,
+      "statuses": {
+        "FEASIBLE": 12
+      },
+      "valid_incumbents": 12,
+      "paired_with_optimum": 12,
+      "matches_optimum": 3,
+      "mean_relative_gap_when_paired": 0.06222714878625732,
+      "worst_relative_gap_when_paired": 0.38571428571428573,
+      "lp_paired": 0,
+      "mean_lp_integrality_gap": null,
+      "worst_lp_integrality_gap": null,
+      "median_seconds": 0.0005941985000390559,
+      "p95_seconds": 0.001055860997439595
+    },
+    {
+      "scenario": "loose_dense",
+      "tasks": 24,
+      "resources": 5,
+      "method": "scarcity_regret",
+      "instances": 12,
+      "statuses": {
+        "FEASIBLE": 12
+      },
+      "valid_incumbents": 12,
+      "paired_with_optimum": 12,
+      "matches_optimum": 9,
+      "mean_relative_gap_when_paired": 0.007065065121914281,
+      "worst_relative_gap_when_paired": 0.04,
+      "lp_paired": 0,
+      "mean_lp_integrality_gap": null,
+      "worst_lp_integrality_gap": null,
+      "median_seconds": 0.0006640515002800385,
+      "p95_seconds": 0.0008167570013029035
+    },
+    {
+      "scenario": "loose_dense",
+      "tasks": 24,
+      "resources": 5,
+      "method": "highs_milp",
+      "instances": 12,
+      "statuses": {
+        "OPTIMAL": 12
+      },
+      "valid_incumbents": 12,
+      "paired_with_optimum": 12,
+      "matches_optimum": 12,
+      "mean_relative_gap_when_paired": 0.0,
+      "worst_relative_gap_when_paired": 0.0,
+      "lp_paired": 0,
+      "mean_lp_integrality_gap": null,
+      "worst_lp_integrality_gap": null,
+      "median_seconds": 0.005544881001696922,
+      "p95_seconds": 0.01284274299905519
+    },
+    {
+      "scenario": "loose_dense",
+      "tasks": 24,
+      "resources": 5,
+      "method": "highs_lp",
+      "instances": 12,
+      "statuses": {
+        "LOWER_BOUND": 12
+      },
+      "valid_incumbents": 0,
+      "paired_with_optimum": 0,
+      "matches_optimum": 0,
+      "mean_relative_gap_when_paired": null,
+      "worst_relative_gap_when_paired": null,
+      "lp_paired": 12,
+      "mean_lp_integrality_gap": 0.005842497749993546,
+      "worst_lp_integrality_gap": 0.025352112676056297,
+      "median_seconds": 0.0023761819993524114,
+      "p95_seconds": 0.002840819000994088
+    },
+    {
+      "scenario": "loose_dense",
+      "tasks": 48,
+      "resources": 8,
+      "method": "cheapest",
+      "instances": 12,
+      "statuses": {
+        "FEASIBLE": 12
+      },
+      "valid_incumbents": 12,
+      "paired_with_optimum": 12,
+      "matches_optimum": 3,
+      "mean_relative_gap_when_paired": 0.048382629707000725,
+      "worst_relative_gap_when_paired": 0.13562386980108498,
+      "lp_paired": 0,
+      "mean_lp_integrality_gap": null,
+      "worst_lp_integrality_gap": null,
+      "median_seconds": 0.002940977501566522,
+      "p95_seconds": 0.0037244960003590677
+    },
+    {
+      "scenario": "loose_dense",
+      "tasks": 48,
+      "resources": 8,
+      "method": "scarcity_regret",
+      "instances": 12,
+      "statuses": {
+        "FEASIBLE": 12
+      },
+      "valid_incumbents": 12,
+      "paired_with_optimum": 12,
+      "matches_optimum": 7,
+      "mean_relative_gap_when_paired": 0.007019989606345413,
+      "worst_relative_gap_when_paired": 0.030201342281879196,
+      "lp_paired": 0,
+      "mean_lp_integrality_gap": null,
+      "worst_lp_integrality_gap": null,
+      "median_seconds": 0.0031652190009481274,
+      "p95_seconds": 0.005434734001028119
+    },
+    {
+      "scenario": "loose_dense",
+      "tasks": 48,
+      "resources": 8,
+      "method": "highs_milp",
+      "instances": 12,
+      "statuses": {
+        "OPTIMAL": 12
+      },
+      "valid_incumbents": 12,
+      "paired_with_optimum": 12,
+      "matches_optimum": 12,
+      "mean_relative_gap_when_paired": 0.0,
+      "worst_relative_gap_when_paired": 0.0,
+      "lp_paired": 0,
+      "mean_lp_integrality_gap": null,
+      "worst_lp_integrality_gap": null,
+      "median_seconds": 0.014413970498935669,
+      "p95_seconds": 0.024791095002001384
+    },
+    {
+      "scenario": "loose_dense",
+      "tasks": 48,
+      "resources": 8,
+      "method": "highs_lp",
+      "instances": 12,
+      "statuses": {
+        "LOWER_BOUND": 12
+      },
+      "valid_incumbents": 0,
+      "paired_with_optimum": 0,
+      "matches_optimum": 0,
+      "mean_relative_gap_when_paired": null,
+      "worst_relative_gap_when_paired": null,
+      "lp_paired": 12,
+      "mean_lp_integrality_gap": 0.003138461861172372,
+      "worst_lp_integrality_gap": 0.008961960025789799,
+      "median_seconds": 0.004432927500602091,
+      "p95_seconds": 0.007650948999071261
+    },
+    {
+      "scenario": "tight_dense",
+      "tasks": 10,
+      "resources": 3,
+      "method": "cheapest",
+      "instances": 12,
+      "statuses": {
+        "DEAD_END": 7,
+        "FEASIBLE": 5
+      },
+      "valid_incumbents": 5,
+      "paired_with_optimum": 5,
+      "matches_optimum": 1,
+      "mean_relative_gap_when_paired": 0.18521918810293517,
+      "worst_relative_gap_when_paired": 0.40077821011673154,
+      "lp_paired": 0,
+      "mean_lp_integrality_gap": null,
+      "worst_lp_integrality_gap": null,
+      "median_seconds": 0.00013157449939171784,
+      "p95_seconds": 0.00027777099967352115
+    },
+    {
+      "scenario": "tight_dense",
+      "tasks": 10,
+      "resources": 3,
+      "method": "scarcity_regret",
+      "instances": 12,
+      "statuses": {
+        "DEAD_END": 5,
+        "FEASIBLE": 7
+      },
+      "valid_incumbents": 7,
+      "paired_with_optimum": 7,
+      "matches_optimum": 3,
+      "mean_relative_gap_when_paired": 0.04427615181203698,
+      "worst_relative_gap_when_paired": 0.1318181818181818,
+      "lp_paired": 0,
+      "mean_lp_integrality_gap": null,
+      "worst_lp_integrality_gap": null,
+      "median_seconds": 0.00013369300177146215,
+      "p95_seconds": 0.00018169800023315474
+    },
+    {
+      "scenario": "tight_dense",
+      "tasks": 10,
+      "resources": 3,
+      "method": "highs_milp",
+      "instances": 12,
+      "statuses": {
+        "OPTIMAL": 12
+      },
+      "valid_incumbents": 12,
+      "paired_with_optimum": 12,
+      "matches_optimum": 12,
+      "mean_relative_gap_when_paired": 0.0,
+      "worst_relative_gap_when_paired": 0.0,
+      "lp_paired": 0,
+      "mean_lp_integrality_gap": null,
+      "worst_lp_integrality_gap": null,
+      "median_seconds": 0.006188642999404692,
+      "p95_seconds": 0.02130604300327832
+    },
+    {
+      "scenario": "tight_dense",
+      "tasks": 10,
+      "resources": 3,
+      "method": "highs_lp",
+      "instances": 12,
+      "statuses": {
+        "LOWER_BOUND": 12
+      },
+      "valid_incumbents": 0,
+      "paired_with_optimum": 0,
+      "matches_optimum": 0,
+      "mean_relative_gap_when_paired": null,
+      "worst_relative_gap_when_paired": null,
+      "lp_paired": 12,
+      "mean_lp_integrality_gap": 0.08039460502260475,
+      "worst_lp_integrality_gap": 0.21761363636363637,
+      "median_seconds": 0.002335071500056074,
+      "p95_seconds": 0.006239143000129843
+    },
+    {
+      "scenario": "tight_dense",
+      "tasks": 24,
+      "resources": 5,
+      "method": "cheapest",
+      "instances": 12,
+      "statuses": {
+        "DEAD_END": 5,
+        "FEASIBLE": 7
+      },
+      "valid_incumbents": 7,
+      "paired_with_optimum": 7,
+      "matches_optimum": 0,
+      "mean_relative_gap_when_paired": 0.23295702421535897,
+      "worst_relative_gap_when_paired": 0.42920353982300885,
+      "lp_paired": 0,
+      "mean_lp_integrality_gap": null,
+      "worst_lp_integrality_gap": null,
+      "median_seconds": 0.0006049544990673894,
+      "p95_seconds": 0.0012488960019254591
+    },
+    {
+      "scenario": "tight_dense",
+      "tasks": 24,
+      "resources": 5,
+      "method": "scarcity_regret",
+      "instances": 12,
+      "statuses": {
+        "DEAD_END": 1,
+        "FEASIBLE": 11
+      },
+      "valid_incumbents": 11,
+      "paired_with_optimum": 11,
+      "matches_optimum": 2,
+      "mean_relative_gap_when_paired": 0.09304111145061632,
+      "worst_relative_gap_when_paired": 0.38529411764705884,
+      "lp_paired": 0,
+      "mean_lp_integrality_gap": null,
+      "worst_lp_integrality_gap": null,
+      "median_seconds": 0.0006779675004509045,
+      "p95_seconds": 0.0009266400011256337
+    },
+    {
+      "scenario": "tight_dense",
+      "tasks": 24,
+      "resources": 5,
+      "method": "highs_milp",
+      "instances": 12,
+      "statuses": {
+        "OPTIMAL": 12
+      },
+      "valid_incumbents": 12,
+      "paired_with_optimum": 12,
+      "matches_optimum": 12,
+      "mean_relative_gap_when_paired": 0.0,
+      "worst_relative_gap_when_paired": 0.0,
+      "lp_paired": 0,
+      "mean_lp_integrality_gap": null,
+      "worst_lp_integrality_gap": null,
+      "median_seconds": 0.015365742501671775,
+      "p95_seconds": 0.04435245900094742
+    },
+    {
+      "scenario": "tight_dense",
+      "tasks": 24,
+      "resources": 5,
+      "method": "highs_lp",
+      "instances": 12,
+      "statuses": {
+        "LOWER_BOUND": 12
+      },
+      "valid_incumbents": 0,
+      "paired_with_optimum": 0,
+      "matches_optimum": 0,
+      "mean_relative_gap_when_paired": null,
+      "worst_relative_gap_when_paired": null,
+      "lp_paired": 12,
+      "mean_lp_integrality_gap": 0.033246854946208194,
+      "worst_lp_integrality_gap": 0.10058823529411778,
+      "median_seconds": 0.0030260080020525493,
+      "p95_seconds": 0.005661649000103353
+    },
+    {
+      "scenario": "tight_dense",
+      "tasks": 48,
+      "resources": 8,
+      "method": "cheapest",
+      "instances": 12,
+      "statuses": {
+        "DEAD_END": 3,
+        "FEASIBLE": 9
+      },
+      "valid_incumbents": 9,
+      "paired_with_optimum": 9,
+      "matches_optimum": 0,
+      "mean_relative_gap_when_paired": 0.23424049791248402,
+      "worst_relative_gap_when_paired": 0.44788273615635177,
+      "lp_paired": 0,
+      "mean_lp_integrality_gap": null,
+      "worst_lp_integrality_gap": null,
+      "median_seconds": 0.002981090499815764,
+      "p95_seconds": 0.007335574002354406
+    },
+    {
+      "scenario": "tight_dense",
+      "tasks": 48,
+      "resources": 8,
+      "method": "scarcity_regret",
+      "instances": 12,
+      "statuses": {
+        "DEAD_END": 1,
+        "FEASIBLE": 11
+      },
+      "valid_incumbents": 11,
+      "paired_with_optimum": 11,
+      "matches_optimum": 0,
+      "mean_relative_gap_when_paired": 0.09191810453775491,
+      "worst_relative_gap_when_paired": 0.19375,
+      "lp_paired": 0,
+      "mean_lp_integrality_gap": null,
+      "worst_lp_integrality_gap": null,
+      "median_seconds": 0.0031729954989714315,
+      "p95_seconds": 0.0077395419975800905
+    },
+    {
+      "scenario": "tight_dense",
+      "tasks": 48,
+      "resources": 8,
+      "method": "highs_milp",
+      "instances": 12,
+      "statuses": {
+        "OPTIMAL": 12
+      },
+      "valid_incumbents": 12,
+      "paired_with_optimum": 12,
+      "matches_optimum": 12,
+      "mean_relative_gap_when_paired": 0.0,
+      "worst_relative_gap_when_paired": 0.0,
+      "lp_paired": 0,
+      "mean_lp_integrality_gap": null,
+      "worst_lp_integrality_gap": null,
+      "median_seconds": 0.04784623599880433,
+      "p95_seconds": 0.23487048300012248
+    },
+    {
+      "scenario": "tight_dense",
+      "tasks": 48,
+      "resources": 8,
+      "method": "highs_lp",
+      "instances": 12,
+      "statuses": {
+        "LOWER_BOUND": 12
+      },
+      "valid_incumbents": 0,
+      "paired_with_optimum": 0,
+      "matches_optimum": 0,
+      "mean_relative_gap_when_paired": null,
+      "worst_relative_gap_when_paired": null,
+      "lp_paired": 12,
+      "mean_lp_integrality_gap": 0.02330246133133395,
+      "worst_lp_integrality_gap": 0.057925347222222236,
+      "median_seconds": 0.005632175998471212,
+      "p95_seconds": 0.013933537000411889
+    },
+    {
+      "scenario": "tight_sparse",
+      "tasks": 10,
+      "resources": 3,
+      "method": "cheapest",
+      "instances": 12,
+      "statuses": {
+        "DEAD_END": 9,
+        "FEASIBLE": 3
+      },
+      "valid_incumbents": 3,
+      "paired_with_optimum": 3,
+      "matches_optimum": 3,
+      "mean_relative_gap_when_paired": 0.0,
+      "worst_relative_gap_when_paired": 0.0,
+      "lp_paired": 0,
+      "mean_lp_integrality_gap": null,
+      "worst_lp_integrality_gap": null,
+      "median_seconds": 9.576199954608455e-05,
+      "p95_seconds": 0.00021679000201402232
+    },
+    {
+      "scenario": "tight_sparse",
+      "tasks": 10,
+      "resources": 3,
+      "method": "scarcity_regret",
+      "instances": 12,
+      "statuses": {
+        "FEASIBLE": 12
+      },
+      "valid_incumbents": 12,
+      "paired_with_optimum": 12,
+      "matches_optimum": 12,
+      "mean_relative_gap_when_paired": 0.0,
+      "worst_relative_gap_when_paired": 0.0,
+      "lp_paired": 0,
+      "mean_lp_integrality_gap": null,
+      "worst_lp_integrality_gap": null,
+      "median_seconds": 0.00012202549805806484,
+      "p95_seconds": 0.00031743900035507977
+    },
+    {
+      "scenario": "tight_sparse",
+      "tasks": 10,
+      "resources": 3,
+      "method": "highs_milp",
+      "instances": 12,
+      "statuses": {
+        "OPTIMAL": 12
+      },
+      "valid_incumbents": 12,
+      "paired_with_optimum": 12,
+      "matches_optimum": 12,
+      "mean_relative_gap_when_paired": 0.0,
+      "worst_relative_gap_when_paired": 0.0,
+      "lp_paired": 0,
+      "mean_lp_integrality_gap": null,
+      "worst_lp_integrality_gap": null,
+      "median_seconds": 0.001997082499656244,
+      "p95_seconds": 0.007581276997370878
+    },
+    {
+      "scenario": "tight_sparse",
+      "tasks": 10,
+      "resources": 3,
+      "method": "highs_lp",
+      "instances": 12,
+      "statuses": {
+        "LOWER_BOUND": 12
+      },
+      "valid_incumbents": 0,
+      "paired_with_optimum": 0,
+      "matches_optimum": 0,
+      "mean_relative_gap_when_paired": null,
+      "worst_relative_gap_when_paired": null,
+      "lp_paired": 12,
+      "mean_lp_integrality_gap": 0.0463323172544045,
+      "worst_lp_integrality_gap": 0.15568783068783074,
+      "median_seconds": 0.002051943498372566,
+      "p95_seconds": 0.0037865880003664643
+    },
+    {
+      "scenario": "tight_sparse",
+      "tasks": 24,
+      "resources": 5,
+      "method": "cheapest",
+      "instances": 12,
+      "statuses": {
+        "DEAD_END": 11,
+        "FEASIBLE": 1
+      },
+      "valid_incumbents": 1,
+      "paired_with_optimum": 1,
+      "matches_optimum": 0,
+      "mean_relative_gap_when_paired": 0.02289156626506024,
+      "worst_relative_gap_when_paired": 0.02289156626506024,
+      "lp_paired": 0,
+      "mean_lp_integrality_gap": null,
+      "worst_lp_integrality_gap": null,
+      "median_seconds": 0.00043069099774584174,
+      "p95_seconds": 0.0006748469968442805
+    },
+    {
+      "scenario": "tight_sparse",
+      "tasks": 24,
+      "resources": 5,
+      "method": "scarcity_regret",
+      "instances": 12,
+      "statuses": {
+        "DEAD_END": 2,
+        "FEASIBLE": 10
+      },
+      "valid_incumbents": 10,
+      "paired_with_optimum": 10,
+      "matches_optimum": 3,
+      "mean_relative_gap_when_paired": 0.053494103429568285,
+      "worst_relative_gap_when_paired": 0.23536585365853657,
+      "lp_paired": 0,
+      "mean_lp_integrality_gap": null,
+      "worst_lp_integrality_gap": null,
+      "median_seconds": 0.0007709445017098915,
+      "p95_seconds": 0.002578763000201434
+    },
+    {
+      "scenario": "tight_sparse",
+      "tasks": 24,
+      "resources": 5,
+      "method": "highs_milp",
+      "instances": 12,
+      "statuses": {
+        "OPTIMAL": 12
+      },
+      "valid_incumbents": 12,
+      "paired_with_optimum": 12,
+      "matches_optimum": 12,
+      "mean_relative_gap_when_paired": 0.0,
+      "worst_relative_gap_when_paired": 0.0,
+      "lp_paired": 0,
+      "mean_lp_integrality_gap": null,
+      "worst_lp_integrality_gap": null,
+      "median_seconds": 0.012869094000052428,
+      "p95_seconds": 0.03300322699942626
+    },
+    {
+      "scenario": "tight_sparse",
+      "tasks": 24,
+      "resources": 5,
+      "method": "highs_lp",
+      "instances": 12,
+      "statuses": {
+        "LOWER_BOUND": 12
+      },
+      "valid_incumbents": 0,
+      "paired_with_optimum": 0,
+      "matches_optimum": 0,
+      "mean_relative_gap_when_paired": null,
+      "worst_relative_gap_when_paired": null,
+      "lp_paired": 12,
+      "mean_lp_integrality_gap": 0.04327928469971614,
+      "worst_lp_integrality_gap": 0.12076608602915034,
+      "median_seconds": 0.004070001501531806,
+      "p95_seconds": 0.012336717001744546
+    },
+    {
+      "scenario": "tight_sparse",
+      "tasks": 48,
+      "resources": 8,
+      "method": "cheapest",
+      "instances": 12,
+      "statuses": {
+        "DEAD_END": 11,
+        "FEASIBLE": 1
+      },
+      "valid_incumbents": 1,
+      "paired_with_optimum": 1,
+      "matches_optimum": 0,
+      "mean_relative_gap_when_paired": 0.061635220125786164,
+      "worst_relative_gap_when_paired": 0.061635220125786164,
+      "lp_paired": 0,
+      "mean_lp_integrality_gap": null,
+      "worst_lp_integrality_gap": null,
+      "median_seconds": 0.0017730005019984674,
+      "p95_seconds": 0.0033121059968834743
+    },
+    {
+      "scenario": "tight_sparse",
+      "tasks": 48,
+      "resources": 8,
+      "method": "scarcity_regret",
+      "instances": 12,
+      "statuses": {
+        "DEAD_END": 4,
+        "FEASIBLE": 8
+      },
+      "valid_incumbents": 8,
+      "paired_with_optimum": 8,
+      "matches_optimum": 1,
+      "mean_relative_gap_when_paired": 0.05410136004854423,
+      "worst_relative_gap_when_paired": 0.1783625730994152,
+      "lp_paired": 0,
+      "mean_lp_integrality_gap": null,
+      "worst_lp_integrality_gap": null,
+      "median_seconds": 0.002692430000024615,
+      "p95_seconds": 0.005356757999834372
+    },
+    {
+      "scenario": "tight_sparse",
+      "tasks": 48,
+      "resources": 8,
+      "method": "highs_milp",
+      "instances": 12,
+      "statuses": {
+        "OPTIMAL": 12
+      },
+      "valid_incumbents": 12,
+      "paired_with_optimum": 12,
+      "matches_optimum": 12,
+      "mean_relative_gap_when_paired": 0.0,
+      "worst_relative_gap_when_paired": 0.0,
+      "lp_paired": 0,
+      "mean_lp_integrality_gap": null,
+      "worst_lp_integrality_gap": null,
+      "median_seconds": 0.03384595799980161,
+      "p95_seconds": 0.20873131799817202
+    },
+    {
+      "scenario": "tight_sparse",
+      "tasks": 48,
+      "resources": 8,
+      "method": "highs_lp",
+      "instances": 12,
+      "statuses": {
+        "LOWER_BOUND": 12
+      },
+      "valid_incumbents": 0,
+      "paired_with_optimum": 0,
+      "matches_optimum": 0,
+      "mean_relative_gap_when_paired": null,
+      "worst_relative_gap_when_paired": null,
+      "lp_paired": 12,
+      "mean_lp_integrality_gap": 0.027129670738741955,
+      "worst_lp_integrality_gap": 0.04508934009141297,
+      "median_seconds": 0.0048333750000892906,
+      "p95_seconds": 0.013369314001465682
+    }
+  ]
+}

@@ -55,10 +55,56 @@ See [summary.json](summary.json) for exact aggregate results. Per-instance outpu
 
 ## Limitations and next experiments
 
-Subset DP is an exponential teaching/reference implementation, not a production solver. The results depend on small synthetic, independently generated cost matrices and the chosen scarcity patterns. This project does not model multi-capacity transport, time windows, uncertainty, or real operational workloads. No comparative performance claims about professional solvers are made. Larger problem families, polynomial assignment solvers and constraint-programming comparisons are planned but not included in this release.
+Subset DP is an exponential teaching/reference implementation, not a production solver. These Experiment 01 results depend on small synthetic, independently generated cost matrices and the chosen scarcity patterns. The original one-to-one model does not address heterogeneous capacity consumption; Experiment 02 below explicitly extends the model to that setting, but still does not model time windows, uncertainty, or real operational workloads.
 
 Seven local regression tests passed, covering counterexamples, infeasibility, tie-breaking, invalid input, exact reference agreement and deterministic replay.
 
-## Provenance
+## Experiment 02 — Generalized assignment and constrained capacity
 
-Original standalone implementations of classical methods; synthetic data only, generated from documented seeds. No imported private code or datasets, and no third-party runtime packages. Licensed MIT.
+[Frozen protocol](GAP_PROTOCOL.md) · [Result summary](gap_results/summary.json) · [Full rows](gap_results/) · [Evidence verifier](verify_gap_results.py)
+
+**Research question:** Can a local heuristic deliver feasible assignments reliably when multiple tasks compete for limited, heterogeneous resource capacity? In the classical generalized assignment problem, each task has a resource-specific consumption and integer cost, an eligibility mask, and exactly one selected resource; each resource has an integer capacity. This benchmark compares two deterministic heuristics with a professional open-source mixed-integer linear programming solver (SciPy/HiGHS) and its linear-programming relaxation.
+
+### Reproduce
+
+```bash
+# Standard-library checks, including the published result witnesses:
+python -m unittest -v
+python verify_gap_results.py
+
+# Optional actual solver (isolated virtual environment recommended):
+python -m pip install -r requirements-milp.txt
+python -m unittest -v
+python verify_gap_results.py --rerun
+python generalized_assignment.py --summary-only
+```
+
+The full runner without `--summary-only` emits all 576 method-instance rows as JSON. The evidence directory stores the same report split into a summary and one JSON array per scenario. The verifier regenerates each input by seed, validates every stored integer assignment independently, checks the arithmetic infeasibility certificate and recomputes the group summaries. Its optional solver replay compares input fingerprints, statuses, objective values, reference costs and LP bounds; elapsed timings and alternate optimal solver assignments are not required to match.
+
+### Protocol and evidence
+
+144 instances: 12 seeds × 4 scenarios × 3 sizes (10 tasks/3 resources, 24/5, 48/8). Every method receives the same instance within each seed/size/scenario. The three feasible scenario families have a planted feasible solution; the deficit family violates the necessary aggregate capacity condition by construction. Two independent exact reference implementations agree with each other and HiGHS on all 48 small instances. HiGHS solved all 108 planted-feasible cases to integer optimality and all 36 deficit cases to infeasibility with a 5-second per-invocation time limit and zero relative MIP gap target. All solver assignments have validated resource indices, eligibility, consumption, objective and a compatible lower bound. The LP relaxation is a lower bound only on optimal LP termination, not an integer assignment.
+
+| Scenario (36 each) | Cheapest feasible | Scarcity/regret feasible | HiGHS integer optimal | Cheapest mean cost gap* | Scarcity/regret gap* | LP gap† |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: |
+| Loose dense | 36/36 | 36/36 | 36/36 | 6.07% | 0.47% | 0.71% |
+| Tight dense | 21/36 | 29/36 | 36/36 | 22.21% | 8.08% | 4.56% |
+| Tight sparse | 5/36 | 30/36 | 36/36 | 1.69% | 3.23% | 3.89% |
+| Capacity deficit | 0/36 | 0/36 | 0/36‡ | — | — | — |
+
+*Conditional mean gap over validated incumbents only, relative to the certified optimum. Denominators differ, so comparing these conditional gaps alone can be misleading. †Mean (integer optimum minus optimal LP bound) / integer optimum over feasible cases. ‡All 36 deficit instances were proven infeasible by both the integer and LP solvers and by the independent arithmetic certificate; the heuristics only report dead ends.
+
+In the tight-sparse family, scarcity/regret found feasible solutions on 30 cases versus 5 for the cheapest baseline. The apparently smaller conditional gap for cheapest reflects its highly restricted coverage: only four instances supported both heuristics, and all four had equal costs. In tight-dense cases, both completed on 19 instances and scarcity/regret had lower cost on 18 and higher cost on one. This is why completion and quality are reported jointly.
+
+### Timing and methodological limitations
+
+The original run used Python 3.12.16, SciPy 1.17.0 and NumPy 2.3.5 in a Linux x86-64 execution environment with BLAS/OpenMP thread-count environment settings of one. Timings include solver model construction and are one-shot observations on that host, not a controlled performance comparison; SciPy's embedded HiGHS parallel settings were not explicitly controlled. Each summary cell includes median and 95th-percentile wall time (nearest rank). The largest tested size has 48 tasks and 8 resources; 108 successful integer solutions do not establish industrial scalability. Seeds are reused across scenarios and sizes, so the results are descriptive paired comparisons rather than independent statistical replicates. Only synthetic distributions have been evaluated; no claim of performance on external GAP datasets, constraint-programming solvers or live systems is made.
+
+Nineteen local regression tests (seven original and twelve additional) passed with the pinned optional solver installed. The full 144-instance, 576-row optional solver replay passed on the same software environment. Platform-specific solver outcomes may differ at the time limit. Standard-library and optional solver CI checks are separate.
+
+### Provenance and licenses
+
+All experiment inputs are original deterministic synthetic instances and all project code is an independent implementation of classical assignment methods. No private datasets, code, confidential benchmark artifacts or internal results are used. Project license: MIT. The optional pinned SciPy and NumPy packages have BSD licenses; SciPy's public [MILP API](https://docs.scipy.org/doc/scipy-1.17.0/reference/generated/scipy.optimize.milp.html) calls the open-source [HiGHS optimizer](https://github.com/ERGO-Code/HiGHS) (MIT). No third-party source code or solver binary is copied into this repository. The actual package license notices are retained by their own distributions.
+
+
+**Certification boundary:** For larger instances, optimality denotes HiGHS optimal termination plus a matching finite solver-reported dual bound and independently validated primal witness, not an externally checkable dual proof or cross-solver validation. In an LP time-limit case a fractional incumbent may be present without a certified bound; the current limit status omits it rather than presenting it as a lower bound. No such time-limit case occurred in this fixture.
